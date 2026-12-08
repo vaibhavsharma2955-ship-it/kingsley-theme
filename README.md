@@ -1,6 +1,6 @@
-# Monarch
+# Kingsley
 
-Monarch is a Shopify theme by **Monarch Commerce Studio**, built for stores that sell to both retail customers and trade/wholesale buyers. A single storefront can present an editorial retail experience to shoppers while giving approved trade accounts volume tier pricing and fast bulk ordering.
+Kingsley is a Shopify theme by **Vaibhav Sharma**, built for stores that sell to both retail customers and trade/wholesale buyers. A single storefront can present an editorial retail experience to shoppers while giving approved trade accounts volume tier pricing and fast bulk ordering.
 
 ## Features
 
@@ -20,7 +20,7 @@ Monarch is a Shopify theme by **Monarch Commerce Studio**, built for stores that
 
 ## Presets
 
-Monarch ships with four presets. A preset is a starting point — after applying one, every setting can be changed in the theme editor.
+Kingsley ships with four presets. A preset is a starting point — after applying one, every setting can be changed in the theme editor.
 
 | Preset | Starting point for |
 | --- | --- |
@@ -31,7 +31,7 @@ Monarch ships with four presets. A preset is a starting point — after applying
 
 ## Documentation
 
-- **Online docs:** https://vaibhavsharma2955-ship-it.github.io/monarch-theme/
+- **Online docs:** https://vaibhavsharma2955-ship-it.github.io/kingsley-theme/
 - [Documentation home](docs/index.md) — installation and getting started
 - [Customization guide](docs/customization.md) — theme editor settings, sections, color schemes
 - [Support](docs/support.md) — how to get help and report a problem
@@ -40,5 +40,5 @@ Monarch ships with four presets. A preset is a starting point — after applying
 
 Support is handled through this repository and by email. See [docs/support.md](docs/support.md) for details, or open an issue:
 
-- GitHub Issues: https://github.com/vaibhavsharma2955-ship-it/monarch-theme/issues
+- GitHub Issues: https://github.com/vaibhavsharma2955-ship-it/kingsley-theme/issues
 - Email: vaibhavsharma2955@gmail.com
