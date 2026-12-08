@@ -1,14 +1,14 @@
-# Monarch documentation
+# Kingsley documentation
 
-Welcome to the Monarch theme documentation. Monarch is a Shopify theme by Monarch Commerce Studio for stores that sell to retail customers, trade/wholesale buyers, or both.
+Welcome to the Kingsley theme documentation. Kingsley is a Shopify theme by Vaibhav Sharma for stores that sell to retail customers, trade/wholesale buyers, or both.
 
-**Online version of these docs:** https://vaibhavsharma2955-ship-it.github.io/monarch-theme/
+**Online version of these docs:** https://vaibhavsharma2955-ship-it.github.io/kingsley-theme/
 
 ## Guides
 
-- [Installation](#installation) — add Monarch to your store (below)
+- [Installation](#installation) — add Kingsley to your store (below)
 - [Getting started](#getting-started) — the first settings to review after installing
-- [Choosing a preset](#choosing-a-preset) — the four starting looks that ship with Monarch
+- [Choosing a preset](#choosing-a-preset) — the four starting looks that ship with Kingsley
 - [Customization guide](customization.md) — theme editor settings, color schemes, and section-by-section notes
 - [Support](support.md) — how to report a problem or ask a question
 
@@ -18,14 +18,14 @@ Welcome to the Monarch theme documentation. Monarch is a Shopify theme by Monarc
 
 1. In your Shopify admin, go to **Online Store → Themes**.
 2. In the **Theme library** area, click **Add theme → Upload zip file**.
-3. Choose the Monarch theme ZIP file and click **Upload file**.
+3. Choose the Kingsley theme ZIP file and click **Upload file**.
 4. When the upload finishes, the theme appears in your Theme library. Click **Customize** to open it in the theme editor, or **Publish** when you are ready to make it live.
 
-> Uploading a theme does not change your live store. Your current theme stays published until you choose to publish Monarch.
+> Uploading a theme does not change your live store. Your current theme stays published until you choose to publish Kingsley.
 
 ### On a development store
 
-The same steps apply on a development store created from the Shopify Partner Dashboard: open the store's admin, then follow **Online Store → Themes → Add theme → Upload zip file** as above. Development stores are a good place to configure trade settings and test checkout before using Monarch on a live store.
+The same steps apply on a development store created from the Shopify Partner Dashboard: open the store's admin, then follow **Online Store → Themes → Add theme → Upload zip file** as above. Development stores are a good place to configure trade settings and test checkout before using Kingsley on a live store.
 
 ## Getting started
 
