@@ -1,6 +1,6 @@
 # Customization guide
 
-Almost everything in Monarch is controlled from the Shopify theme editor (**Online Store → Themes → Customize**). This guide covers the global theme settings first, then the sections you will use most.
+Almost everything in Kingsley is controlled from the Shopify theme editor (**Online Store → Themes → Customize**). This guide covers the global theme settings first, then the sections you will use most.
 
 ## Theme settings
 
@@ -8,7 +8,7 @@ Open **Theme settings** (the gear icon in the theme editor) for store-wide optio
 
 ### Colors
 
-Monarch uses color schemes. Each section has a **Color scheme** setting, so the hero can use one scheme while the bundle section uses another. Edit a scheme's colors once and every section using that scheme updates. Most sections default to Scheme 1; the lookbook, bundle, comparison, and FAQ sections use Scheme 3 in the default layout for contrast.
+Kingsley uses color schemes. Each section has a **Color scheme** setting, so the hero can use one scheme while the bundle section uses another. Edit a scheme's colors once and every section using that scheme updates. Most sections default to Scheme 1; the lookbook, bundle, comparison, and FAQ sections use Scheme 3 in the default layout for contrast.
 
 ### Typography
 
@@ -53,7 +53,7 @@ The header and footer are **section groups**, so they appear on every page.
 
 ## Key sections
 
-Sections are added, removed, and reordered per template in the theme editor. The sections below are the ones that define Monarch.
+Sections are added, removed, and reordered per template in the theme editor. The sections below are the ones that define Kingsley.
 
 ### Editorial Hero
 
@@ -101,4 +101,4 @@ The Cart Drawer section works with the drawer cart type (Theme settings → Cart
 
 ## Templates
 
-Monarch includes templates for the homepage, product, collection, cart, search, blog, article, standard pages, and customer account pages (login, register, account, addresses, order). Predictive search results are powered by the Predictive Search section, which you can find in the theme editor's section list.
+Kingsley includes templates for the homepage, product, collection, cart, search, blog, article, standard pages, and customer account pages (login, register, account, addresses, order). Predictive search results are powered by the Predictive Search section, which you can find in the theme editor's section list.
